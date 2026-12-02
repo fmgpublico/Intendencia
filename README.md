@@ -146,7 +146,7 @@ En https://dzone.com/articles/spring-boot-3-keycloak implementan un converter pa
         set FECHA=%date:~-4,4%%date:~-7,2%%date:~-10,2%
         `
         `        
-        "C:\Entorno\PostgreSQL\18\bin\pg_dump.exe" --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\intendencia_productos_bancarios_%FECHA%.sql" intendencia_productos_bancarios
+        C:\Entorno\PostgreSQL\18\bin\pg_dump.exe --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\intendencia_productos_bancarios_%FECHA%.sql" intendencia_productos_bancarios
         `
 
         `
@@ -159,11 +159,11 @@ En https://dzone.com/articles/spring-boot-3-keycloak implementan un converter pa
         set FECHA=%date:~-4,4%%date:~-7,2%%date:~-10,2%
         `
         `  
-        "C:\Entorno\PostgreSQL\18\bin\pg_dump.exe" --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\keycloakdev_%FECHA%.sql" keycloakdev
+        C:\Entorno\PostgreSQL\18\bin\pg_dump.exe --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\keycloakdev_%FECHA%.sql" keycloakdev
         `
 
         `
-        "C:\Entorno\PostgreSQL\16\bin\pg_restore.exe" --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\keycloakdev_%FECHA%.sql"
+        C:\Entorno\PostgreSQL\18\bin\pg_restore.exe --host 192.168.0.16 --port 5418 --username postgres -W --format custom --blobs --verbose --file "C:\borrar\keycloakdev_%FECHA%.sql"
         `
 
 - Desde el contenedor PostgreSQL.18
@@ -308,7 +308,7 @@ systemctl --user list-unit-files | grep postgresql18
 systemctl --user list-dependencies default.target | grep postgresql
 systemctl --user list-dependencies postgresql18-container.service
 
--- Para ver si la unidad tiene errore:
+-- Para ver si la unidad tiene errores:
 systemd-analyze verify .config/systemd/user/postgresql18-container.service
 
 
@@ -396,6 +396,7 @@ systemctl --user is-active keycloak-26-4-container.service
 
     Se explica la sentencia:
 
+	- En la conexión al servidor PostgreSQL se usa el nombre del contenedor en vez de la IP, y el puerto interno del contenedor.
     - Se configura Keycloak como un **proxy**, sin necesidad de tener que instalar un Apache que haga de proxy inverso.
     - Se configura la **comunicación TLS**, por lo que se indica KC_HTTP_ENABLED=false.  
     Se indican la clave privada y el certificado. Para tenerlos en el contenedor, se monta un volumen que mapea la ruta /home/paco/SSL de la máquina con la ruta /opt/keycloak/certs en el contenedor.
