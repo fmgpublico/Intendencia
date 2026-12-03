@@ -1,4 +1,17 @@
 
+- [Pendiente](#pendiente)
+- [Páginas de la aplicación](#paginas-de-la-aplicacion)
+- [Hacer una llamada al API REST de intendencia clientes.](#hacer-una-llamada-al-api-rest-de-intendencia-clientes)
+- [Comandos para ejecutar la aplicación](#comandos-para-ejecutar-la-aplicacion)
+- [Ejecución de la aplicación](#ejecucion-de-la-aplicacion)
+- [Código de la aplicación](#codigo-de-la-aplicacion)
+- [Copia de seguridad y restauración de las bases de datos](#copia-de-seguridad-y-restauracion-de-las-bases-de-datos)
+- [Restauración de las bases de datos en el contenedor PostgreSQL en la máquina Fedora Linux](#restauracion-de-las-bases-de-datos-en-el-contenedor-postgresql-en-la-maquina-fedora-linux)
+- [Servicio para arrancar automáticamente el contenedor PostgreSQL.18](#servicio-para-arrancar-automaticamente-el-contenedor-postgresql.18)
+- [Servicio para arrancar automáticamente el contenedor Keycloak.26.4.0](#servicio-para-arrancar-automaticamente-el-contenedor-keycloak.26.4.0)
+- [Instalar entorno](#instalar-entorno)
+
+
 # Pendiente
 
 - Botón volver en la página de alta y edición de cliente.
@@ -39,7 +52,7 @@ Campos a mostrar:
 	- Nombre banco
 	- 
 
-# Hacer una llamada al API REST de intendencia clientes.
+# Hacer una llamada al API REST de intendencia clientes
 
 ```
 curl -i -o - http://localhost:8082/clientes/findAll --header "Authorization: Bearer eyJhbGciOiJSUzI1NiIsInR5cCIgOiAiSldUIiwia2lkIiA6ICJpQmJCNWdxbWI2RGNSY0VCZUNDMkNSeUFwbkhQczZVVFo0Q1k3emlmTnV3In0.eyJleHAiOjE3NTM5NDcxNzMsImlhdCI6MTc1Mzk0Njg3MywianRpIjoib25ydHJvOjc0NGIxOGQwLWM5ZTQtNDMwNy04NTM4LTVkM2EwMTNhM2MyMyIsImlzcyI6Imh0dHA6Ly9sb2NhbGhvc3Q6OTA5MC9yZWFsbXMvaW50ZW5kZW5jaWEiLCJhdWQiOiJhY2NvdW50Iiwic3ViIjoiNmNhNmJlNjItZWFkMi00YmU2LTlmNzItMzhlMGM1OWEzOTc2IiwidHlwIjoiQmVhcmVyIiwiYXpwIjoiaW50ZW5kZW5jaWEiLCJzaWQiOiI3YzY3MGRmMS1iZTgxLTRkMjktYjJmNC1lOTE0MzRhNWJmNTgiLCJhY3IiOiIxIiwiYWxsb3dlZC1vcmlnaW5zIjpbImh0dHA6Ly9sb2NhbGhvc3Q6ODA4MiJdLCJyZWFsbV9hY2Nlc3MiOnsicm9sZXMiOlsib2ZmbGluZV9hY2Nlc3MiLCJ1bWFfYXV0aG9yaXphdGlvbiIsImRlZmF1bHQtcm9sZXMtaW50ZW5kZW5jaWEiXX0sInJlc291cmNlX2FjY2VzcyI6eyJhY2NvdW50Ijp7InJvbGVzIjpbIm1hbmFnZS1hY2NvdW50IiwibWFuYWdlLWFjY291bnQtbGlua3MiLCJ2aWV3LXByb2ZpbGUiXX19LCJzY29wZSI6ImVtYWlsIHByb2ZpbGUiLCJlbWFpbF92ZXJpZmllZCI6dHJ1ZSwicHJlZmVycmVkX3VzZXJuYW1lIjoiaW50ZW5kZW5jaWExIiwiZW1haWwiOiJmbWFydGluQGVzbGEuY29tIn0.LW4JCz8Ui_K3TR0F92naTmZUJpkzs97HSUAUWnRjMWnfoANCod9uMVaQ7M0HHQqy_ALIRi3mGmiZq8lfioZ1yshmUDmNa0r8pxTl6ze5FsbMSq9Hc3VBvYGwy6zqV4uLzDLzK7osvhLsUqqKQhCwUO9EAP0kCpkStrYhr5jW4ybOXvMDvOQAv47RdbORGZ08pc6c4fHwfif3l6gGIccU-yUzHxvCL-5veaKWqgP6F6lr3ljR89yg6mI20KXmPpKpzi8Z3iiBebLbTt8iYN5Yjin7vryRNKP5WHLpt5FdDb6QsDHvl7ysx4je7iYBP17XrBT130DCeLG6cO2fX4CgTg"
@@ -363,6 +376,7 @@ systemctl --user is-active keycloak-26-4-container.service
     `
 
 - ¿Se crea una máquina?
+	En el entorno que se ha montado para Intendencia no se ha creado una máquina.
 
 - Se crea una red con Podman
 
