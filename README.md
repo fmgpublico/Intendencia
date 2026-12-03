@@ -1,16 +1,15 @@
 
 - [Pendiente](#pendiente)
-- [Páginas de la aplicación](#paginas-de-la-aplicacion)
+- [Páginas de la aplicación](#páginas-de-la-aplicación)
 - [Hacer una llamada al API REST de intendencia clientes.](#hacer-una-llamada-al-api-rest-de-intendencia-clientes)
-- [Comandos para ejecutar la aplicación](#comandos-para-ejecutar-la-aplicacion)
-- [Ejecución de la aplicación](#ejecucion-de-la-aplicacion)
-- [Código de la aplicación](#codigo-de-la-aplicacion)
-- [Copia de seguridad y restauración de las bases de datos](#copia-de-seguridad-y-restauracion-de-las-bases-de-datos)
-- [Restauración de las bases de datos en el contenedor PostgreSQL en la máquina Fedora Linux](#restauracion-de-las-bases-de-datos-en-el-contenedor-postgresql-en-la-maquina-fedora-linux)
-- [Servicio para arrancar automáticamente el contenedor PostgreSQL.18](#servicio-para-arrancar-automaticamente-el-contenedor-postgresql.18)
-- [Servicio para arrancar automáticamente el contenedor Keycloak.26.4.0](#servicio-para-arrancar-automaticamente-el-contenedor-keycloak.26.4.0)
+- [Comandos para ejecutar la aplicación](#comandos-para-ejecutar-la-aplicación)
+- [Ejecución de la aplicación](#ejecución-de-la-aplicación)
+- [Código de la aplicación](#código-de-la-aplicación)
+- [Copia de seguridad y restauración de las bases de datos](#copia-de-seguridad-y-restauración-de-las-bases-de-datos)
+- [Restauración de las bases de datos en el contenedor PostgreSQL en la máquina Fedora Linux](#restauración-de-las-bases-de-datos-en-el-contenedor-postgresql-en-la-máquina-fedora-linux)
+- [Servicio para arrancar automáticamente el contenedor PostgreSQL.18](#servicio-para-arrancar-automáticamente-el-contenedor-postgresql.18)
+- [Servicio para arrancar automáticamente el contenedor Keycloak.26.4.0](#servicio-para-arrancar-automáticamente-el-contenedor-keycloak.26.4.0)
 - [Instalar entorno](#instalar-entorno)
-
 
 # Pendiente
 
